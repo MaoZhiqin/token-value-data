@@ -83,8 +83,8 @@
     "bytes": 3993,
     "shingleCount": 38,
     "mode": "http",
-    "checkedAt": "2026-12-06T07:46:12.661Z",
-    "lastGoodAt": "2026-12-06T07:46:12.661Z"
+    "checkedAt": "2026-12-06T20:41:04.408Z",
+    "lastGoodAt": "2026-12-06T20:41:04.408Z"
   },
   "https://cloud.baidu.com/product/qianfan_home/token_plan_personal.html": {
     "shingles": [
@@ -228,8 +228,8 @@
     "bytes": 7321,
     "shingleCount": 72,
     "mode": "browser",
-    "checkedAt": "2026-12-06T07:46:28.487Z",
-    "lastGoodAt": "2026-12-06T07:46:28.487Z"
+    "checkedAt": "2026-12-06T20:41:19.044Z",
+    "lastGoodAt": "2026-12-06T20:41:19.044Z"
   },
   "https://www2.scnet.cn/ac/openapi/doc/2.0/moduleapi/plans/token-plan.html": {
     "shingles": [
@@ -357,8 +357,8 @@
     "bytes": 4181,
     "shingleCount": 40,
     "mode": "http",
-    "checkedAt": "2026-12-06T07:46:10.952Z",
-    "lastGoodAt": "2026-12-06T07:46:10.952Z"
+    "checkedAt": "2026-12-06T20:41:03.098Z",
+    "lastGoodAt": "2026-12-06T20:41:03.098Z"
   },
   "https://cloud.tencent.com/announce/detail/2432": {
     "shingles": [
@@ -425,8 +425,8 @@
     "bytes": 1752,
     "shingleCount": 16,
     "mode": "http",
-    "checkedAt": "2026-12-06T07:46:10.417Z",
-    "lastGoodAt": "2026-12-06T07:46:10.417Z"
+    "checkedAt": "2026-12-06T20:41:02.586Z",
+    "lastGoodAt": "2026-12-06T20:41:02.586Z"
   },
   "https://cloud.tencent.com/document/product/1823/130060": {
     "shingles": [
@@ -609,8 +609,8 @@
     "bytes": 7043,
     "shingleCount": 69,
     "mode": "http",
-    "checkedAt": "2026-12-06T07:46:10.899Z",
-    "lastGoodAt": "2026-12-06T07:46:10.899Z"
+    "checkedAt": "2026-12-06T20:41:03.156Z",
+    "lastGoodAt": "2026-12-06T20:41:03.156Z"
   },
   "https://help.aliyun.com/zh/model-studio/token-plan-overview": {
     "shingles": [
@@ -965,8 +965,8 @@
     "bytes": 17671,
     "shingleCount": 175,
     "mode": "http",
-    "checkedAt": "2026-12-06T07:46:13.550Z",
-    "lastGoodAt": "2026-12-06T07:46:13.550Z"
+    "checkedAt": "2026-12-06T20:41:04.651Z",
+    "lastGoodAt": "2026-12-06T20:41:04.651Z"
   },
   "https://cloud.baidu.com/doc/qianfan/s/wmh4sv6ya": {
     "shingles": [
@@ -1361,8 +1361,8 @@
     "bytes": 22829,
     "shingleCount": 227,
     "mode": "http",
-    "checkedAt": "2026-12-06T07:46:13.764Z",
-    "lastGoodAt": "2026-12-06T07:46:13.764Z"
+    "checkedAt": "2026-12-06T20:41:04.700Z",
+    "lastGoodAt": "2026-12-06T20:41:04.700Z"
   },
   "https://help.aliyun.com/zh/model-studio/coding-plan": {
     "shingles": [
@@ -2650,8 +2650,8 @@
     "bytes": 40917,
     "shingleCount": 408,
     "mode": "http",
-    "checkedAt": "2026-12-06T07:46:11.834Z",
-    "lastGoodAt": "2026-12-06T07:46:11.834Z"
+    "checkedAt": "2026-12-06T20:41:04.221Z",
+    "lastGoodAt": "2026-12-06T20:41:04.221Z"
   },
   "https://www.scnet.cn/home/subject/maas/index.html": {
     "shingles": [
@@ -2875,8 +2875,8 @@
     "bytes": 6425,
     "shingleCount": 63,
     "mode": "http",
-    "checkedAt": "2026-12-06T07:46:13.936Z",
-    "lastGoodAt": "2026-12-06T07:46:13.936Z"
+    "checkedAt": "2026-12-06T20:41:05.309Z",
+    "lastGoodAt": "2026-12-06T20:41:05.309Z"
   },
   "https://help.aliyun.com/zh/model-studio/model-pricing": {
     "shingles": [
@@ -4646,23 +4646,23 @@
       "ae4b60466e37",
       "83e1d395ef28",
       "b7eb0e9aab7a",
-      "4024826dcaf9",
-      "262f9c45f47f",
-      "c73f8d04b827",
-      "d5ebb6c3231a",
-      "8ef8b1df8032",
-      "242f8d3e8b5b",
-      "2196e8cfafad",
-      "2f8df794fa08",
-      "081c131e4461",
-      "a0db10625374",
-      "1ed7a2b49541",
-      "4c5431698eb4",
-      "1407f02b6ddf",
-      "65bce5fc18ae",
-      "a60eab152409",
-      "dce2105ce0e9",
-      "10ed75abd269"
+      "55a6bce51221",
+      "ed73b92862ff",
+      "bd4aef81832d",
+      "4030d616c163",
+      "2f435e09d142",
+      "4a35f37fa534",
+      "564f5f8be22b",
+      "f723259e1bcd",
+      "e8d916b6e39a",
+      "d17a733bdcca",
+      "07f71275c1fa",
+      "0353d42406b5",
+      "77985c2644ce",
+      "18fcdc70dafe",
+      "cfcb9744708c",
+      "d96aa1ed0d68",
+      "8595cd9428e5"
     ],
     "numbers": [
       "0",
@@ -4751,14 +4751,14 @@
     "lines": [
       "a2cb31b26997",
       "79f4a3391621",
-      "d353aa773fdc"
+      "086242d988ff"
     ],
-    "hash": "77c62c6a6f8ce993",
-    "bytes": 4029,
+    "hash": "680da2bb290116f3",
+    "bytes": 4030,
     "shingleCount": 39,
     "mode": "http",
-    "checkedAt": "2026-12-06T07:46:15.815Z",
-    "lastGoodAt": "2026-12-06T07:46:15.815Z"
+    "checkedAt": "2026-12-06T20:41:06.533Z",
+    "lastGoodAt": "2026-12-06T20:41:06.533Z"
   },
   "https://www.volcengine.com/docs/ark/agent-plan-personal-afp-credits-billing-rules?lang=zh": {
     "shingles": [
@@ -6005,8 +6005,8 @@
     "bytes": 14305,
     "shingleCount": 142,
     "mode": "browser",
-    "checkedAt": "2026-12-06T07:46:30.422Z",
-    "lastGoodAt": "2026-12-06T07:46:30.422Z"
+    "checkedAt": "2026-12-06T20:41:16.660Z",
+    "lastGoodAt": "2026-12-06T20:41:16.660Z"
   },
   "https://commandcode.ai/docs/resources/pricing-limits": {
     "shingles": [
@@ -6643,8 +6643,8 @@
     "bytes": 40161,
     "shingleCount": 400,
     "mode": "http",
-    "checkedAt": "2026-12-06T07:46:10.011Z",
-    "lastGoodAt": "2026-12-06T07:46:10.011Z"
+    "checkedAt": "2026-12-06T20:41:02.242Z",
+    "lastGoodAt": "2026-12-06T20:41:02.242Z"
   },
   "https://platform.minimaxi.com/document/price": {
     "shingles": [
@@ -8400,12 +8400,12 @@
     "bytes": 107581,
     "shingleCount": 1074,
     "mode": "http",
-    "checkedAt": "2026-12-06T07:46:21.314Z",
-    "lastGoodAt": "2026-12-06T07:46:21.314Z"
+    "checkedAt": "2026-12-06T20:41:09.158Z",
+    "lastGoodAt": "2026-12-06T20:41:09.158Z"
   },
   "https://ollama.com/pricing": {
     "shingles": [
-      "eb0dfbbe4a97",
+      "32120cb2fb76",
       "3f21e74337e5",
       "05d77a2c8a99",
       "93f9a194bbc2",
@@ -8520,7 +8520,7 @@
       "120",
       "15.00",
       "16.67",
-      "189.3",
+      "189.4",
       "2",
       "2.00",
       "2.10",
@@ -8550,14 +8550,14 @@
       "90"
     ],
     "lines": [
-      "65da494e8e2f"
+      "67ec1a53c290"
     ],
-    "hash": "5db1b251fd2c82ff",
+    "hash": "ea08780d184b1e44",
     "bytes": 6499,
     "shingleCount": 63,
     "mode": "http",
-    "checkedAt": "2026-12-06T07:46:09.722Z",
-    "lastGoodAt": "2026-12-06T07:46:09.722Z"
+    "checkedAt": "2026-12-06T20:41:02.005Z",
+    "lastGoodAt": "2026-12-06T20:41:02.008Z"
   },
   "https://platform.kimi.ai/docs/pricing/chat": {
     "shingles": [
@@ -9399,8 +9399,8 @@
     "bytes": 47179,
     "shingleCount": 470,
     "mode": "http",
-    "checkedAt": "2026-12-06T07:46:11.782Z",
-    "lastGoodAt": "2026-12-06T07:46:11.782Z"
+    "checkedAt": "2026-12-06T20:41:03.410Z",
+    "lastGoodAt": "2026-12-06T20:41:03.410Z"
   },
   "https://commandcode.ai/pricing": {
     "shingles": [
@@ -10426,8 +10426,8 @@
     "bytes": 41609,
     "shingleCount": 415,
     "mode": "http",
-    "checkedAt": "2026-12-06T07:46:14.412Z",
-    "lastGoodAt": "2026-12-06T07:46:14.412Z"
+    "checkedAt": "2026-12-06T20:41:05.047Z",
+    "lastGoodAt": "2026-12-06T20:41:05.047Z"
   },
   "https://platform.minimax.io/docs/pricing": {
     "shingles": [
@@ -12192,8 +12192,8 @@
     "bytes": 123403,
     "shingleCount": 1233,
     "mode": "http",
-    "checkedAt": "2026-12-06T07:46:12.722Z",
-    "lastGoodAt": "2026-12-06T07:46:12.722Z"
+    "checkedAt": "2026-12-06T20:41:04.535Z",
+    "lastGoodAt": "2026-12-06T20:41:04.535Z"
   },
   "https://docs.z.ai/guides/overview/pricing": {
     "shingles": [
@@ -12699,8 +12699,8 @@
     "bytes": 39466,
     "shingleCount": 393,
     "mode": "http",
-    "checkedAt": "2026-12-06T07:46:11.742Z",
-    "lastGoodAt": "2026-12-06T07:46:11.742Z"
+    "checkedAt": "2026-12-06T20:41:03.590Z",
+    "lastGoodAt": "2026-12-06T20:41:03.590Z"
   },
   "https://open.bigmodel.cn/pricing": {
     "shingles": [
@@ -12802,29 +12802,68 @@
     "bytes": 2565,
     "shingleCount": 24,
     "mode": "browser",
-    "checkedAt": "2026-12-06T07:46:30.060Z",
-    "lastGoodAt": "2026-12-06T07:46:30.060Z"
+    "checkedAt": "2026-12-06T20:41:17.718Z",
+    "lastGoodAt": "2026-12-06T20:41:17.718Z"
   },
   "https://www.kimi.com/membership/pricing": {
     "shingles": [
-      "df86914957b7",
-      "3d6aa95ba026",
-      "a448b86974ae"
+      "913cc7f34cc3",
+      "529d923a4506",
+      "4d58325bd72d",
+      "1aac0199bd8f",
+      "999f8f317f61",
+      "761ccc12edc1",
+      "821b3f6aabb2",
+      "7838765d918c",
+      "48a923ba2d3e",
+      "ab1d5d065428",
+      "a39c0408d3ad",
+      "0a3b50d43ccd",
+      "a7219785cf3b",
+      "7895714f5e3f",
+      "487cd0397b3d",
+      "a178d8bb8d1d",
+      "715df42a6643"
     ],
     "numbers": [
+      "0",
+      "1",
+      "10",
+      "100",
+      "15",
+      "159",
+      "180",
+      "19",
+      "1908",
+      "199",
+      "2",
+      "20",
+      "25",
       "3",
-      "3.1"
+      "3.1",
+      "31",
+      "372",
+      "39",
+      "4",
+      "480",
+      "5",
+      "50",
+      "500",
+      "79",
+      "8",
+      "948",
+      "99"
     ],
     "lines": [
       "227e78197533",
-      "c146674577ab"
+      "0f6b71762122"
     ],
-    "hash": "1c89416aecec23d2",
-    "bytes": 401,
-    "shingleCount": 3,
+    "hash": "6cee51d9ff7c9ded",
+    "bytes": 1835,
+    "shingleCount": 17,
     "mode": "browser",
-    "checkedAt": "2026-12-06T07:46:17.201Z",
-    "lastGoodAt": "2026-12-06T07:46:17.201Z"
+    "checkedAt": "2026-12-06T20:41:12.559Z",
+    "lastGoodAt": "2026-12-06T20:41:12.559Z"
   },
   "https://bigmodel.cn/glm-coding": {
     "shingles": [
@@ -12917,8 +12956,8 @@
     "bytes": 2728,
     "shingleCount": 26,
     "mode": "browser",
-    "checkedAt": "2026-12-06T07:46:26.892Z",
-    "lastGoodAt": "2026-12-06T07:46:26.892Z"
+    "checkedAt": "2026-12-06T20:41:17.419Z",
+    "lastGoodAt": "2026-12-06T20:41:17.419Z"
   },
   "https://platform.minimaxi.com/subscribe/token-plan": {
     "shingles": [
@@ -12980,8 +13019,8 @@
     "bytes": 1887,
     "shingleCount": 17,
     "mode": "browser",
-    "checkedAt": "2026-12-06T07:46:21.737Z",
-    "lastGoodAt": "2026-12-06T07:46:21.737Z"
+    "checkedAt": "2026-12-06T20:41:11.893Z",
+    "lastGoodAt": "2026-12-06T20:41:11.893Z"
   },
   "https://mimo.mi.com/docs/zh-CN/price/pay-as-you-go": {
     "shingles": [
@@ -13058,8 +13097,8 @@
     "bytes": 2293,
     "shingleCount": 21,
     "mode": "http",
-    "checkedAt": "2026-12-06T07:46:13.428Z",
-    "lastGoodAt": "2026-12-06T07:46:13.428Z"
+    "checkedAt": "2026-12-06T20:41:04.919Z",
+    "lastGoodAt": "2026-12-06T20:41:04.919Z"
   },
   "https://www.siliconflow.com/pricing": {
     "shingles": [
@@ -13328,8 +13367,8 @@
     "bytes": 15333,
     "shingleCount": 152,
     "mode": "http",
-    "checkedAt": "2026-12-06T07:46:12.379Z",
-    "lastGoodAt": "2026-12-06T07:46:12.379Z"
+    "checkedAt": "2026-12-06T20:41:03.987Z",
+    "lastGoodAt": "2026-12-06T20:41:03.987Z"
   },
   "https://mimo.mi.com/docs/zh-CN/tokenplan/subscription": {
     "shingles": [
@@ -13491,8 +13530,8 @@
     "bytes": 4858,
     "shingleCount": 47,
     "mode": "browser",
-    "checkedAt": "2026-12-06T07:46:17.525Z",
-    "lastGoodAt": "2026-12-06T07:46:17.525Z"
+    "checkedAt": "2026-12-06T20:41:08.758Z",
+    "lastGoodAt": "2026-12-06T20:41:08.758Z"
   },
   "https://antigravity.google/docs/plans": {
     "shingles": [
@@ -13511,89 +13550,102 @@
       "70717c05d5d1",
       "1b4755dc0203",
       "1132af484aa2",
-      "be0039ae6fbf",
-      "e25da8448dfd",
-      "4541066bd52f",
-      "c69844ffb9b2",
-      "a8cdb017db5a",
-      "fffcf3543b03",
-      "42890badb9d3",
-      "8ebff78fb523",
-      "b50d8063960f",
-      "a88ef9cb1872",
-      "309acce2d952",
-      "757965813129",
-      "c8179d8b6306",
-      "f0bdc0def78f",
-      "775de6fa0985",
-      "d3fa26bd2b43",
-      "f1442d56225d",
-      "30985eeb177f",
-      "129546bddd98",
-      "3234b9f8711f",
-      "fea57042892b",
-      "259a1dcb3ef2",
-      "82c8d94518e7",
-      "e3d30c32661e",
-      "298abbc0171c",
-      "2a17a55db9fa",
-      "08dee5236626",
-      "fcbb3f328bec",
-      "f99aa7e8a2b7",
-      "54221842370e",
-      "6c2ab65f3e45",
-      "70e6529258fd",
-      "f8cf6e6c992e",
-      "e85947e2435d",
-      "7bfc6fcee7e4",
-      "0bdd5e51440a",
-      "e73d461965ad",
-      "087441780a27",
-      "9e46406a1115",
-      "010fadc8a926",
-      "1f5a9888eb2a",
-      "b701c85d4589",
-      "1c76ca2a36fd",
-      "6aee2fc034a7",
-      "a3835115f2e2",
-      "0236908534e8",
-      "5875e6d1467c",
-      "a471142ec016",
-      "2e879da1f458",
-      "2c56cd08ae5c",
-      "6ed1e5fb936e",
-      "d5e7aa7174b8",
-      "28213bbd0595",
-      "7f62a74c3e0c",
-      "cd7d2a1149f5",
-      "9c2fbc8bb69c",
-      "7202d5235dca",
-      "4556f5d44a3b",
-      "d91a11e0f146",
-      "fbc25976a31c",
-      "25143efce6a7",
-      "92e9bccb2db8",
-      "fb04327555cd",
-      "8f3b914b7ba2",
-      "dd22ba5c1f14",
-      "b3ce789690db"
+      "c7834959d9a4",
+      "50c6b7ebf2b5",
+      "7aa7a849a97d",
+      "fd0fb02c0af4",
+      "437697339c56",
+      "b32629a81121",
+      "900dd44b8288",
+      "cc8c2c2a7bfd",
+      "47145e8aab26",
+      "7627327d91ac",
+      "cf71767b826a",
+      "26e35a92ed98",
+      "28b37c2386c0",
+      "21f50ff48133",
+      "c1efa4d735d8",
+      "f4eecf0626b5",
+      "3b5e06dc1949",
+      "e3e7e26b27ce",
+      "e1dcde398ba3",
+      "ad02ef8f158b",
+      "95bdcba95c11",
+      "d6f89c96b95f",
+      "55f2a38db041",
+      "5992618d7ec9",
+      "be365bc1b893",
+      "064f17cae683",
+      "4c550ac6009e",
+      "370d18e9cdcf",
+      "ea45b8d20023",
+      "026eaf9880ee",
+      "45fbb27846d7",
+      "dad3ab288d82",
+      "1c1377c8dfad",
+      "cbc80d0bbc20",
+      "dde73a6dd83d",
+      "0a8c40c2c986",
+      "1e7302996c05",
+      "47b81f6ce3ca",
+      "829f31ead1e4",
+      "c901c738cc59",
+      "84abf23ffa9e",
+      "747e1fbe04d5",
+      "43c09b4bfd51",
+      "66e4e02bd3cd",
+      "e3e2a9ae297c",
+      "2da509a34b1f",
+      "41298bbda936",
+      "71de9ab85e9c",
+      "e5216eccfea1",
+      "54296498bdf3",
+      "64184ce4c56b",
+      "38f41843dc06",
+      "7e7d8b4c7980",
+      "c1398bc5cce6",
+      "e922313cda28",
+      "1d1bb332c1bf",
+      "eb121333168f",
+      "8a6f1938d558",
+      "455938ca7a5a",
+      "45681aa0cdcf",
+      "adfbc3f2dc9a",
+      "3edc31235c40",
+      "a91efe924348",
+      "d62e808c9f7e",
+      "b4363d4e2062",
+      "d4d2df780bf7",
+      "e4110d5d2f00",
+      "8e2c8b946f59",
+      "2a569eb6a90c",
+      "19623cc1fa80",
+      "2412de653695",
+      "ff58e141a537",
+      "27b1947ff21c",
+      "6b326816f1a3",
+      "b63728cc86b4",
+      "7917a93ddb0e",
+      "b98ae79c2d32"
     ],
     "numbers": [
       "0",
       "2",
+      "2.38",
       "3",
       "4"
     ],
     "lines": [
-      "ecdc86f56aab",
-      "53788e36b552"
+      "4b8eda50b090",
+      "a872026dc02a",
+      "c05932190804"
     ],
-    "hash": "1717db95da360e2d",
-    "bytes": 8215,
-    "shingleCount": 81,
+    "hash": "51fc57b7060a81f2",
+    "bytes": 9320,
+    "shingleCount": 92,
     "mode": "http",
-    "checkedAt": "2026-12-06T07:46:12.697Z",
-    "lastGoodAt": "2026-12-06T07:46:12.697Z"
+    "checkedAt": "2026-12-06T20:41:04.366Z",
+    "lastGoodAt": "2026-12-06T20:41:04.366Z"
   },
   "https://antigravity.google/blog/changes-to-antigravity-plans": {
     "shingles": [
@@ -13687,8 +13739,8 @@
     "bytes": 6806,
     "shingleCount": 67,
     "mode": "http",
-    "checkedAt": "2026-12-06T07:46:10.056Z",
-    "lastGoodAt": "2026-12-06T07:46:10.056Z"
+    "checkedAt": "2026-12-06T20:41:02.429Z",
+    "lastGoodAt": "2026-12-06T20:41:02.429Z"
   },
   "https://x.ai/pricing": {
     "shingles": [
@@ -13753,8 +13805,8 @@
     "bytes": 4154,
     "shingleCount": 40,
     "mode": "http",
-    "checkedAt": "2026-12-06T07:46:12.668Z",
-    "lastGoodAt": "2026-12-06T07:46:12.668Z"
+    "checkedAt": "2026-12-06T20:41:04.314Z",
+    "lastGoodAt": "2026-12-06T20:41:04.314Z"
   },
   "https://opencode.ai/docs/go": {
     "shingles": [
@@ -14004,8 +14056,8 @@
     "bytes": 17291,
     "shingleCount": 171,
     "mode": "http",
-    "checkedAt": "2026-12-06T07:46:12.575Z",
-    "lastGoodAt": "2026-12-06T07:46:12.575Z"
+    "checkedAt": "2026-12-06T20:41:04.153Z",
+    "lastGoodAt": "2026-12-06T20:41:04.153Z"
   },
   "https://claude.com/pricing": {
     "shingles": [
@@ -14306,8 +14358,8 @@
     "bytes": 24037,
     "shingleCount": 239,
     "mode": "http",
-    "checkedAt": "2026-12-06T07:46:10.097Z",
-    "lastGoodAt": "2026-12-06T07:46:10.097Z"
+    "checkedAt": "2026-12-06T20:41:02.452Z",
+    "lastGoodAt": "2026-12-06T20:41:02.452Z"
   },
   "https://opencode.ai/docs/zen": {
     "shingles": [
@@ -14755,8 +14807,8 @@
     "bytes": 27743,
     "shingleCount": 276,
     "mode": "http",
-    "checkedAt": "2026-12-06T07:46:12.588Z",
-    "lastGoodAt": "2026-12-06T07:46:12.588Z"
+    "checkedAt": "2026-12-06T20:41:04.194Z",
+    "lastGoodAt": "2026-12-06T20:41:04.194Z"
   },
   "https://docs.x.ai/docs/pricing": {
     "shingles": [
@@ -14964,8 +15016,8 @@
     "bytes": 13254,
     "shingleCount": 131,
     "mode": "http",
-    "checkedAt": "2026-12-06T07:46:12.902Z",
-    "lastGoodAt": "2026-12-06T07:46:12.902Z"
+    "checkedAt": "2026-12-06T20:41:04.453Z",
+    "lastGoodAt": "2026-12-06T20:41:04.453Z"
   },
   "https://developers.openai.com/api/docs/pricing": {
     "shingles": [
@@ -15279,8 +15331,8 @@
     "bytes": 21163,
     "shingleCount": 210,
     "mode": "http",
-    "checkedAt": "2026-12-06T07:46:12.568Z",
-    "lastGoodAt": "2026-12-06T07:46:12.568Z"
+    "checkedAt": "2026-12-06T20:41:04.128Z",
+    "lastGoodAt": "2026-12-06T20:41:04.128Z"
   },
   "https://platform.claude.com/docs/en/about-claude/pricing": {
     "shingles": [
@@ -15721,8 +15773,8 @@
     "bytes": 30920,
     "shingleCount": 308,
     "mode": "http",
-    "checkedAt": "2026-12-06T07:46:12.766Z",
-    "lastGoodAt": "2026-12-06T07:46:12.766Z"
+    "checkedAt": "2026-12-06T20:41:04.289Z",
+    "lastGoodAt": "2026-12-06T20:41:04.289Z"
   },
   "https://ai.google.dev/gemini-api/docs/pricing": {
     "shingles": [
@@ -16936,8 +16988,8 @@
     "bytes": 101829,
     "shingleCount": 1011,
     "mode": "http",
-    "checkedAt": "2026-12-06T07:46:12.851Z",
-    "lastGoodAt": "2026-12-06T07:46:12.851Z"
+    "checkedAt": "2026-12-06T20:41:04.432Z",
+    "lastGoodAt": "2026-12-06T20:41:04.432Z"
   },
   "https://ark.volcengine.com/region:cn-beijing/docs/agent-plan-personal-plan-overview": {
     "shingles": [
@@ -17106,8 +17158,8 @@
     "bytes": 6049,
     "shingleCount": 59,
     "mode": "http",
-    "checkedAt": "2026-12-06T07:46:11.537Z",
-    "lastGoodAt": "2026-12-06T07:46:11.537Z"
+    "checkedAt": "2026-12-06T20:41:04.081Z",
+    "lastGoodAt": "2026-12-06T20:41:04.081Z"
   },
   "https://chatgpt.com/codex/pricing": {
     "shingles": [
@@ -17115,22 +17167,22 @@
       "e84a98c5335d",
       "0f2b7ca6899b",
       "ad390f084d09",
-      "bc8e7ec63883",
-      "880004a99ac3",
-      "6ee4fe5c4587",
-      "b4374ab7b769",
-      "4514983a233d",
-      "3f8c2f21021b",
-      "7c4c83fc69d3",
-      "538f3da6b12d",
-      "8855e622bb60",
-      "14568c956eee",
-      "052a9cf7386f",
-      "1fee27fa3938",
-      "952298318bc2",
-      "8f017db8b749",
-      "8e2eba28e009",
-      "93f454b7d3bd"
+      "b4fe7f0e36e8",
+      "1f3bf721279c",
+      "2e1288cfeac4",
+      "1faab74ef80a",
+      "409f4fef5d85",
+      "e039efc4ea31",
+      "f510958f34c6",
+      "c50009e7f1a0",
+      "7971e6b5d437",
+      "a009c8314c3e",
+      "2cff4930f8f1",
+      "bf28c7d06b29",
+      "52d007ddab83",
+      "e1c7ea2bdf6a",
+      "d49fe872e4a4",
+      "8e47821e61e5"
     ],
     "numbers": [
       "10",
@@ -17160,8 +17212,11 @@
       "91df6aed9e98",
       "17fa6740d644",
       "4cc3c70d2c1f",
-      "7083eb8d9452",
-      "af667aafc4f7",
+      "42c742395a38",
+      "c9e38a241056",
+      "df6eebf8e528",
+      "9c0ecb648ccc",
+      "734dc8c018e1",
       "b22ff3ee40b5",
       "aa9c05f6c6ca",
       "e4d6516f99a5",
@@ -17180,11 +17235,11 @@
       "1c66741b9e83",
       "874c697d8aa1"
     ],
-    "hash": "dd012489cea4ded2",
-    "bytes": 2126,
+    "hash": "406c3d1b53e50135",
+    "bytes": 2148,
     "shingleCount": 20,
     "mode": "http",
-    "checkedAt": "2026-12-06T07:46:12.801Z",
-    "lastGoodAt": "2026-12-06T07:46:12.801Z"
+    "checkedAt": "2026-12-06T20:41:04.475Z",
+    "lastGoodAt": "2026-12-06T20:41:04.475Z"
   }
 }
