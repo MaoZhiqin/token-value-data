@@ -1,49 +1,46 @@
 {
   "trigger": "cli",
-  "generatedAt": "2026-12-12T05:57:09.603Z",
-  "finishedAt": "2026-12-12T05:57:27.384Z",
-  "durationMs": 17781,
-  "nextRunAt": "2026-12-12T17:57:09.603Z",
+  "generatedAt": "2026-12-13T04:38:35.722Z",
+  "finishedAt": "2026-12-13T04:38:52.922Z",
+  "durationMs": 17200,
+  "nextRunAt": "2026-12-13T16:38:35.722Z",
   "fx": {
-    "USDCNY": 6.692041,
+    "USDCNY": 6.6956,
     "source": "open.er-api.com",
-    "fetchedAt": "2026-12-12T05:57:10.489Z",
+    "fetchedAt": "2026-12-13T04:38:36.441Z",
     "stale": false,
     "attempts": [
       {
         "endpoint": "open.er-api.com",
         "url": "https://open.er-api.com/v6/latest/USD",
         "ok": true,
-        "rate": 6.692041,
-        "ms": 884
+        "rate": 6.6956,
+        "ms": 718
       }
     ]
   },
   "sourceCheck": {
     "total": 38,
-    "changed": 15,
+    "changed": 9,
     "unreachable": 1,
     "flaky": 0,
     "shell": 0,
-    "problems": 16,
+    "problems": 10,
     "details": [
       {
         "url": "https://ai.google.dev/gemini-api/docs/pricing",
-        "state": "changed",
+        "state": "unchanged",
         "httpStatus": 200,
         "bytes": 106403,
-        "previousBytes": 106000,
-        "diffRatio": 0.1667,
-        "numChanged": 2,
-        "numAdded": [
-          "12",
-          "95"
-        ],
+        "previousBytes": 106403,
+        "diffRatio": 0,
+        "numChanged": 0,
+        "numAdded": [],
         "numRemoved": [],
         "viaBrowser": false,
-        "ms": 3652,
-        "checkedAt": "2026-12-12T05:57:13.332Z",
-        "lastGoodAt": "2026-12-12T05:57:13.332Z"
+        "ms": 1983,
+        "checkedAt": "2026-12-13T04:38:37.773Z",
+        "lastGoodAt": "2026-12-13T04:38:37.773Z"
       },
       {
         "url": "https://antigravity.google/blog/changes-to-antigravity-plans",
@@ -56,24 +53,24 @@
         "numAdded": [],
         "numRemoved": [],
         "viaBrowser": false,
-        "ms": 3445,
-        "checkedAt": "2026-12-12T05:57:13.112Z",
-        "lastGoodAt": "2026-12-12T05:57:13.112Z"
+        "ms": 680,
+        "checkedAt": "2026-12-13T04:38:36.461Z",
+        "lastGoodAt": "2026-12-13T04:38:36.461Z"
       },
       {
         "url": "https://antigravity.google/docs/plans",
-        "state": "changed",
+        "state": "unchanged",
         "httpStatus": 200,
         "bytes": 9460,
-        "previousBytes": 9459,
-        "diffRatio": 0.3333,
+        "previousBytes": 9460,
+        "diffRatio": 0,
         "numChanged": 0,
         "numAdded": [],
         "numRemoved": [],
         "viaBrowser": false,
-        "ms": 871,
-        "checkedAt": "2026-12-12T05:57:10.537Z",
-        "lastGoodAt": "2026-12-12T05:57:10.537Z"
+        "ms": 1736,
+        "checkedAt": "2026-12-13T04:38:37.516Z",
+        "lastGoodAt": "2026-12-13T04:38:37.516Z"
       },
       {
         "url": "https://api-docs.deepseek.com/quick_start/pricing",
@@ -86,24 +83,24 @@
         "numAdded": [],
         "numRemoved": [],
         "viaBrowser": false,
-        "ms": 3562,
-        "checkedAt": "2026-12-12T05:57:13.231Z",
-        "lastGoodAt": "2026-12-12T05:57:13.231Z"
+        "ms": 2831,
+        "checkedAt": "2026-12-13T04:38:38.614Z",
+        "lastGoodAt": "2026-12-13T04:38:38.614Z"
       },
       {
         "url": "https://ark.volcengine.com/region:cn-beijing/docs/agent-plan-personal-plan-overview",
         "state": "unchanged",
         "httpStatus": 200,
-        "bytes": 6100,
+        "bytes": 6115,
         "previousBytes": 6100,
         "diffRatio": 0.0185,
         "numChanged": 0,
         "numAdded": [],
         "numRemoved": [],
         "viaBrowser": false,
-        "ms": 1435,
-        "checkedAt": "2026-12-12T05:57:11.091Z",
-        "lastGoodAt": "2026-12-12T05:57:11.091Z"
+        "ms": 1399,
+        "checkedAt": "2026-12-13T04:38:37.171Z",
+        "lastGoodAt": "2026-12-13T04:38:37.171Z"
       },
       {
         "url": "https://bigmodel.cn/glm-coding",
@@ -116,9 +113,9 @@
         "numAdded": [],
         "numRemoved": [],
         "viaBrowser": true,
-        "ms": 12746,
-        "checkedAt": "2026-12-12T05:57:22.407Z",
-        "lastGoodAt": "2026-12-12T05:57:22.407Z"
+        "ms": 17134,
+        "checkedAt": "2026-12-13T04:38:52.911Z",
+        "lastGoodAt": "2026-12-13T04:38:52.911Z"
       },
       {
         "url": "https://chatgpt.com/codex/pricing",
@@ -131,9 +128,9 @@
         "numAdded": [],
         "numRemoved": [],
         "viaBrowser": false,
-        "ms": 3487,
-        "checkedAt": "2026-12-12T05:57:13.152Z",
-        "lastGoodAt": "2026-12-12T05:57:13.152Z"
+        "ms": 2000,
+        "checkedAt": "2026-12-13T04:38:37.779Z",
+        "lastGoodAt": "2026-12-13T04:38:37.779Z"
       },
       {
         "url": "https://claude.com/pricing",
@@ -146,9 +143,9 @@
         "numAdded": [],
         "numRemoved": [],
         "viaBrowser": false,
-        "ms": 898,
-        "checkedAt": "2026-12-12T05:57:10.562Z",
-        "lastGoodAt": "2026-12-12T05:57:10.562Z"
+        "ms": 784,
+        "checkedAt": "2026-12-13T04:38:36.563Z",
+        "lastGoodAt": "2026-12-13T04:38:36.563Z"
       },
       {
         "url": "https://cloud.baidu.com/doc/qianfan/s/rmh4stp0j",
@@ -161,57 +158,39 @@
         "numAdded": [],
         "numRemoved": [],
         "viaBrowser": false,
-        "ms": 6116,
-        "checkedAt": "2026-12-12T05:57:15.790Z",
-        "lastGoodAt": "2026-12-12T05:57:15.790Z"
+        "ms": 3050,
+        "checkedAt": "2026-12-13T04:38:38.835Z",
+        "lastGoodAt": "2026-12-13T04:38:38.835Z"
       },
       {
         "url": "https://cloud.baidu.com/doc/qianfan/s/wmh4sv6ya",
-        "state": "changed",
+        "state": "unchanged",
         "httpStatus": 200,
         "bytes": 22436,
-        "previousBytes": 22841,
-        "diffRatio": 0.1,
-        "numChanged": 71,
-        "numAdded": [
-          "0.04",
-          "0.1",
-          "0.15",
-          "0.2",
-          "0.23",
-          "0.3",
-          "0.4",
-          "0.45"
-        ],
-        "numRemoved": [
-          "0.00002",
-          "0.00004",
-          "0.00005",
-          "0.0001",
-          "0.00015",
-          "0.0002",
-          "0.00023",
-          "0.0003"
-        ],
+        "previousBytes": 22436,
+        "diffRatio": 0,
+        "numChanged": 0,
+        "numAdded": [],
+        "numRemoved": [],
         "viaBrowser": false,
-        "ms": 3967,
-        "checkedAt": "2026-12-12T05:57:13.638Z",
-        "lastGoodAt": "2026-12-12T05:57:13.638Z"
+        "ms": 4135,
+        "checkedAt": "2026-12-13T04:38:39.919Z",
+        "lastGoodAt": "2026-12-13T04:38:39.919Z"
       },
       {
         "url": "https://cloud.baidu.com/product/qianfan_home/token_plan_personal.html",
-        "state": "changed",
+        "state": "unchanged",
         "httpStatus": null,
         "bytes": 7340,
-        "previousBytes": 7311,
-        "diffRatio": 0.1429,
+        "previousBytes": 7340,
+        "diffRatio": 0,
         "numChanged": 0,
         "numAdded": [],
         "numRemoved": [],
         "viaBrowser": true,
-        "ms": 16654,
-        "checkedAt": "2026-12-12T05:57:26.311Z",
-        "lastGoodAt": "2026-12-12T05:57:26.311Z"
+        "ms": 16010,
+        "checkedAt": "2026-12-13T04:38:51.783Z",
+        "lastGoodAt": "2026-12-13T04:38:51.783Z"
       },
       {
         "url": "https://cloud.tencent.com/announce/detail/2432",
@@ -224,9 +203,9 @@
         "numAdded": [],
         "numRemoved": [],
         "viaBrowser": false,
-        "ms": 1578,
-        "checkedAt": "2026-12-12T05:57:11.238Z",
-        "lastGoodAt": "2026-12-12T05:57:11.238Z"
+        "ms": 1166,
+        "checkedAt": "2026-12-13T04:38:36.941Z",
+        "lastGoodAt": "2026-12-13T04:38:36.941Z"
       },
       {
         "url": "https://cloud.tencent.com/document/product/1823/130055",
@@ -239,9 +218,9 @@
         "numAdded": [],
         "numRemoved": [],
         "viaBrowser": false,
-        "ms": 3334,
-        "checkedAt": "2026-12-12T05:57:13.004Z",
-        "lastGoodAt": "2026-12-12T05:57:13.004Z"
+        "ms": 2480,
+        "checkedAt": "2026-12-13T04:38:38.264Z",
+        "lastGoodAt": "2026-12-13T04:38:38.264Z"
       },
       {
         "url": "https://cloud.tencent.com/document/product/1823/130060",
@@ -254,59 +233,39 @@
         "numAdded": [],
         "numRemoved": [],
         "viaBrowser": false,
-        "ms": 1964,
-        "checkedAt": "2026-12-12T05:57:11.623Z",
-        "lastGoodAt": "2026-12-12T05:57:11.623Z"
+        "ms": 1375,
+        "checkedAt": "2026-12-13T04:38:37.149Z",
+        "lastGoodAt": "2026-12-13T04:38:37.149Z"
       },
       {
         "url": "https://commandcode.ai/docs/resources/pricing-limits",
-        "state": "changed",
+        "state": "unchanged",
         "httpStatus": 200,
         "bytes": 42389,
-        "previousBytes": 42340,
-        "diffRatio": 0.2,
-        "numChanged": 3,
-        "numAdded": [
-          "120",
-          "6.3"
-        ],
-        "numRemoved": [
-          "119"
-        ],
+        "previousBytes": 42389,
+        "diffRatio": 0,
+        "numChanged": 0,
+        "numAdded": [],
+        "numRemoved": [],
         "viaBrowser": false,
-        "ms": 874,
-        "checkedAt": "2026-12-12T05:57:10.527Z",
-        "lastGoodAt": "2026-12-12T05:57:10.527Z"
+        "ms": 778,
+        "checkedAt": "2026-12-13T04:38:36.547Z",
+        "lastGoodAt": "2026-12-13T04:38:36.547Z"
       },
       {
         "url": "https://developers.openai.com/api/docs/pricing",
-        "state": "changed",
+        "state": "unchanged",
         "httpStatus": 200,
         "bytes": 21172,
-        "previousBytes": 21218,
-        "diffRatio": 1,
-        "numChanged": 13,
-        "numAdded": [
-          "0.01",
-          "1.5",
-          "1200",
-          "6.3",
-          "600"
-        ],
-        "numRemoved": [
-          "150.00",
-          "2.5",
-          "240.00",
-          "3",
-          "300.00",
-          "48.00",
-          "6.25",
-          "75.00"
-        ],
+        "previousBytes": 21172,
+        "diffRatio": 0,
+        "numChanged": 0,
+        "numAdded": [],
+        "numRemoved": [],
         "viaBrowser": false,
-        "ms": 3399,
-        "checkedAt": "2026-12-12T05:57:13.080Z",
-        "lastGoodAt": "2026-12-12T05:57:13.080Z"
+        "ms": 1676,
+        "checkedAt": "2026-12-13T04:38:37.467Z",
+        "lastGoodAt": "2026-12-13T04:38:37.467Z"
       },
       {
         "url": "https://docs.x.ai/docs/pricing",
@@ -319,35 +278,35 @@
         "numAdded": [],
         "numRemoved": [],
         "viaBrowser": false,
-        "ms": 3940,
-        "checkedAt": "2026-12-12T05:57:13.620Z",
-        "lastGoodAt": "2026-12-12T05:57:13.620Z"
+        "ms": 1825,
+        "checkedAt": "2026-12-13T04:38:37.616Z",
+        "lastGoodAt": "2026-12-13T04:38:37.616Z"
       },
       {
         "url": "https://docs.z.ai/guides/overview/pricing",
         "state": "changed",
         "httpStatus": 200,
-        "bytes": 40527,
+        "bytes": 40659,
         "previousBytes": 40527,
         "diffRatio": 0.0323,
         "numChanged": 2,
         "numAdded": [
-          "4539"
+          "4540"
         ],
         "numRemoved": [
-          "4527"
+          "4539"
         ],
         "viaBrowser": false,
-        "ms": 2679,
-        "checkedAt": "2026-12-12T05:57:12.355Z",
-        "lastGoodAt": "2026-12-12T05:57:12.355Z"
+        "ms": 1454,
+        "checkedAt": "2026-12-13T04:38:37.242Z",
+        "lastGoodAt": "2026-12-13T04:38:37.242Z"
       },
       {
         "url": "https://help.x.com/en/using-x/x-premium",
         "state": "unreachable",
         "httpStatus": 403,
         "error": "HTTP 403",
-        "ms": 811
+        "ms": 620
       },
       {
         "url": "https://mimo.mi.com/docs/zh-CN/price/pay-as-you-go",
@@ -360,9 +319,9 @@
         "numAdded": [],
         "numRemoved": [],
         "viaBrowser": false,
-        "ms": 3855,
-        "checkedAt": "2026-12-12T05:57:13.537Z",
-        "lastGoodAt": "2026-12-12T05:57:13.537Z"
+        "ms": 2562,
+        "checkedAt": "2026-12-13T04:38:38.354Z",
+        "lastGoodAt": "2026-12-13T04:38:38.354Z"
       },
       {
         "url": "https://mimo.mi.com/docs/zh-CN/tokenplan/subscription",
@@ -375,24 +334,28 @@
         "numAdded": [],
         "numRemoved": [],
         "viaBrowser": true,
-        "ms": 7014,
-        "checkedAt": "2026-12-12T05:57:16.677Z",
-        "lastGoodAt": "2026-12-12T05:57:16.677Z"
+        "ms": 7491,
+        "checkedAt": "2026-12-13T04:38:43.269Z",
+        "lastGoodAt": "2026-12-13T04:38:43.269Z"
       },
       {
         "url": "https://ollama.com/pricing",
         "state": "changed",
         "httpStatus": 200,
-        "bytes": 6532,
-        "previousBytes": 6499,
+        "bytes": 6530,
+        "previousBytes": 6532,
         "diffRatio": 1,
-        "numChanged": 0,
-        "numAdded": [],
-        "numRemoved": [],
+        "numChanged": 2,
+        "numAdded": [
+          "190"
+        ],
+        "numRemoved": [
+          "189.9"
+        ],
         "viaBrowser": false,
-        "ms": 619,
-        "checkedAt": "2026-12-12T05:57:10.274Z",
-        "lastGoodAt": "2026-12-12T05:57:10.274Z"
+        "ms": 462,
+        "checkedAt": "2026-12-13T04:38:36.233Z",
+        "lastGoodAt": "2026-12-13T04:38:36.233Z"
       },
       {
         "url": "https://open.bigmodel.cn/pricing",
@@ -405,50 +368,39 @@
         "numAdded": [],
         "numRemoved": [],
         "viaBrowser": true,
-        "ms": 13557,
-        "checkedAt": "2026-12-12T05:57:23.231Z",
-        "lastGoodAt": "2026-12-12T05:57:23.231Z"
+        "ms": 15976,
+        "checkedAt": "2026-12-13T04:38:51.762Z",
+        "lastGoodAt": "2026-12-13T04:38:51.762Z"
       },
       {
         "url": "https://opencode.ai/docs/go",
         "state": "changed",
         "httpStatus": 200,
-        "bytes": 20677,
-        "previousBytes": 18812,
-        "diffRatio": 0.8,
-        "numChanged": 1,
-        "numAdded": [
-          "14"
-        ],
+        "bytes": 20549,
+        "previousBytes": 20677,
+        "diffRatio": 0.4,
+        "numChanged": 0,
+        "numAdded": [],
         "numRemoved": [],
         "viaBrowser": false,
-        "ms": 3219,
-        "checkedAt": "2026-12-12T05:57:12.882Z",
-        "lastGoodAt": "2026-12-12T05:57:12.882Z"
+        "ms": 1766,
+        "checkedAt": "2026-12-13T04:38:37.544Z",
+        "lastGoodAt": "2026-12-13T04:38:37.544Z"
       },
       {
         "url": "https://opencode.ai/docs/zen",
         "state": "changed",
         "httpStatus": 200,
-        "bytes": 31784,
-        "previousBytes": 29635,
-        "diffRatio": 0.9091,
-        "numChanged": 11,
-        "numAdded": [
-          "0.008",
-          "0.020",
-          "0.035",
-          "10",
-          "1152",
-          "131072",
-          "2.60",
-          "2048"
-        ],
+        "bytes": 31414,
+        "previousBytes": 31784,
+        "diffRatio": 0.2727,
+        "numChanged": 0,
+        "numAdded": [],
         "numRemoved": [],
         "viaBrowser": false,
-        "ms": 3367,
-        "checkedAt": "2026-12-12T05:57:13.047Z",
-        "lastGoodAt": "2026-12-12T05:57:13.047Z"
+        "ms": 1810,
+        "checkedAt": "2026-12-13T04:38:37.602Z",
+        "lastGoodAt": "2026-12-13T04:38:37.602Z"
       },
       {
         "url": "https://platform.claude.com/docs/en/about-claude/pricing",
@@ -461,87 +413,97 @@
         "numAdded": [],
         "numRemoved": [],
         "viaBrowser": false,
-        "ms": 3453,
-        "checkedAt": "2026-12-12T05:57:13.134Z",
-        "lastGoodAt": "2026-12-12T05:57:13.134Z"
+        "ms": 1791,
+        "checkedAt": "2026-12-13T04:38:37.583Z",
+        "lastGoodAt": "2026-12-13T04:38:37.583Z"
       },
       {
         "url": "https://platform.kimi.ai/docs/pricing/chat",
         "state": "changed",
         "httpStatus": 200,
-        "bytes": 145472,
-        "previousBytes": 145482,
+        "bytes": 145604,
+        "previousBytes": 145472,
         "diffRatio": 0.0079,
-        "numChanged": 3,
+        "numChanged": 2,
         "numAdded": [
-          "4539"
+          "4540"
         ],
         "numRemoved": [
-          "4527",
-          "84"
+          "4539"
         ],
         "viaBrowser": false,
-        "ms": 2672,
-        "checkedAt": "2026-12-12T05:57:12.347Z",
-        "lastGoodAt": "2026-12-12T05:57:12.347Z"
+        "ms": 2014,
+        "checkedAt": "2026-12-13T04:38:37.801Z",
+        "lastGoodAt": "2026-12-13T04:38:37.801Z"
       },
       {
         "url": "https://platform.kimi.com/docs/pricing/chat",
         "state": "changed",
         "httpStatus": 200,
-        "bytes": 25169,
+        "bytes": 25301,
         "previousBytes": 25169,
         "diffRatio": 0.0052,
         "numChanged": 2,
         "numAdded": [
-          "4539"
+          "4540"
         ],
         "numRemoved": [
-          "4527"
+          "4539"
         ],
         "viaBrowser": false,
-        "ms": 4230,
-        "checkedAt": "2026-12-12T05:57:13.907Z",
-        "lastGoodAt": "2026-12-12T05:57:13.907Z"
+        "ms": 3092,
+        "checkedAt": "2026-12-13T04:38:38.881Z",
+        "lastGoodAt": "2026-12-13T04:38:38.881Z"
       },
       {
         "url": "https://platform.minimax.io/docs/pricing",
         "state": "changed",
         "httpStatus": 200,
-        "bytes": 124676,
-        "previousBytes": 124686,
+        "bytes": 124808,
+        "previousBytes": 124676,
         "diffRatio": 0.0079,
-        "numChanged": 3,
+        "numChanged": 2,
         "numAdded": [
-          "4539"
+          "4540"
         ],
         "numRemoved": [
-          "4527",
-          "84"
+          "4539"
         ],
         "viaBrowser": false,
-        "ms": 3520,
-        "checkedAt": "2026-12-12T05:57:13.196Z",
-        "lastGoodAt": "2026-12-12T05:57:13.196Z"
+        "ms": 1746,
+        "checkedAt": "2026-12-13T04:38:37.534Z",
+        "lastGoodAt": "2026-12-13T04:38:37.534Z"
       },
       {
         "url": "https://platform.minimaxi.com/document/price",
         "state": "changed",
         "httpStatus": 200,
-        "bytes": 109516,
-        "previousBytes": 109334,
-        "diffRatio": 0.015,
-        "numChanged": 2,
+        "bytes": 48743,
+        "previousBytes": 109516,
+        "diffRatio": 0.1007,
+        "numChanged": 120,
         "numAdded": [
-          "4539"
+          "2.7",
+          "2.74",
+          "4540",
+          "811",
+          "83",
+          "95"
         ],
         "numRemoved": [
-          "4527"
+          "0.025",
+          "0.03",
+          "0.05",
+          "0.10",
+          "0.125",
+          "0.13",
+          "0.1430",
+          "0.1531"
         ],
         "viaBrowser": false,
-        "ms": 8623,
-        "checkedAt": "2026-12-12T05:57:18.298Z",
-        "lastGoodAt": "2026-12-12T05:57:18.298Z"
+        "ms": 5769,
+        "checkedAt": "2026-12-13T04:38:41.556Z",
+        "lastGoodAt": "2026-12-13T04:38:41.556Z"
       },
       {
         "url": "https://platform.minimaxi.com/subscribe/token-plan",
@@ -554,9 +516,9 @@
         "numAdded": [],
         "numRemoved": [],
         "viaBrowser": true,
-        "ms": 9748,
-        "checkedAt": "2026-12-12T05:57:19.409Z",
-        "lastGoodAt": "2026-12-12T05:57:19.409Z"
+        "ms": 9774,
+        "checkedAt": "2026-12-13T04:38:45.551Z",
+        "lastGoodAt": "2026-12-13T04:38:45.551Z"
       },
       {
         "url": "https://siliconflow.cn/pricing",
@@ -569,9 +531,9 @@
         "numAdded": [],
         "numRemoved": [],
         "viaBrowser": false,
-        "ms": 5889,
-        "checkedAt": "2026-12-12T05:57:15.567Z",
-        "lastGoodAt": "2026-12-12T05:57:15.567Z"
+        "ms": 4204,
+        "checkedAt": "2026-12-13T04:38:39.993Z",
+        "lastGoodAt": "2026-12-13T04:38:39.993Z"
       },
       {
         "url": "https://www.kimi.com/membership/pricing",
@@ -584,9 +546,9 @@
         "numAdded": [],
         "numRemoved": [],
         "viaBrowser": true,
-        "ms": 12210,
-        "checkedAt": "2026-12-12T05:57:21.871Z",
-        "lastGoodAt": "2026-12-12T05:57:21.871Z"
+        "ms": 10240,
+        "checkedAt": "2026-12-13T04:38:46.017Z",
+        "lastGoodAt": "2026-12-13T04:38:46.017Z"
       },
       {
         "url": "https://www.scnet.cn/home/subject/maas/index.html",
@@ -599,9 +561,9 @@
         "numAdded": [],
         "numRemoved": [],
         "viaBrowser": false,
-        "ms": 4063,
-        "checkedAt": "2026-12-12T05:57:13.742Z",
-        "lastGoodAt": "2026-12-12T05:57:13.742Z"
+        "ms": 3265,
+        "checkedAt": "2026-12-13T04:38:39.055Z",
+        "lastGoodAt": "2026-12-13T04:38:39.055Z"
       },
       {
         "url": "https://www.siliconflow.com/pricing",
@@ -614,32 +576,28 @@
         "numAdded": [],
         "numRemoved": [],
         "viaBrowser": false,
-        "ms": 2977,
-        "checkedAt": "2026-12-12T05:57:12.656Z",
-        "lastGoodAt": "2026-12-12T05:57:12.656Z"
+        "ms": 1610,
+        "checkedAt": "2026-12-13T04:38:37.400Z",
+        "lastGoodAt": "2026-12-13T04:38:37.400Z"
       },
       {
         "url": "https://www.volcengine.com/docs/ark/model-pricing",
         "state": "changed",
         "httpStatus": null,
-        "bytes": 14188,
-        "previousBytes": 14351,
-        "diffRatio": 0.023,
-        "numChanged": 6,
+        "bytes": 14661,
+        "previousBytes": 14188,
+        "diffRatio": 0.506,
+        "numChanged": 2,
         "numAdded": [
-          "11"
+          "12"
         ],
         "numRemoved": [
-          "0.06",
-          "108.75",
-          "126.875",
-          "163.125",
-          "72.5"
+          "11"
         ],
         "viaBrowser": true,
-        "ms": 17706,
-        "checkedAt": "2026-12-12T05:57:27.376Z",
-        "lastGoodAt": "2026-12-12T05:57:27.376Z"
+        "ms": 15983,
+        "checkedAt": "2026-12-13T04:38:51.767Z",
+        "lastGoodAt": "2026-12-13T04:38:51.767Z"
       },
       {
         "url": "https://www2.scnet.cn/ac/openapi/doc/2.0/moduleapi/plans/token-plan.html",
@@ -652,9 +610,9 @@
         "numAdded": [],
         "numRemoved": [],
         "viaBrowser": false,
-        "ms": 1454,
-        "checkedAt": "2026-12-12T05:57:11.115Z",
-        "lastGoodAt": "2026-12-12T05:57:11.115Z"
+        "ms": 1540,
+        "checkedAt": "2026-12-13T04:38:37.317Z",
+        "lastGoodAt": "2026-12-13T04:38:37.317Z"
       },
       {
         "url": "https://x.ai/pricing",
@@ -667,9 +625,9 @@
         "numAdded": [],
         "numRemoved": [],
         "viaBrowser": false,
-        "ms": 3419,
-        "checkedAt": "2026-12-12T05:57:13.087Z",
-        "lastGoodAt": "2026-12-12T05:57:13.087Z"
+        "ms": 1705,
+        "checkedAt": "2026-12-13T04:38:37.487Z",
+        "lastGoodAt": "2026-12-13T04:38:37.487Z"
       }
     ]
   }
