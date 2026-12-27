@@ -84,73 +84,149 @@
     "bytes": 4058,
     "shingleCount": 39,
     "mode": "http",
-    "checkedAt": "2026-12-27T05:57:31.967Z",
-    "lastGoodAt": "2026-12-27T05:57:31.967Z"
+    "checkedAt": "2026-12-27T18:07:17.976Z",
+    "lastGoodAt": "2026-12-27T18:07:17.976Z"
   },
   "https://cloud.baidu.com/product/qianfan_home/token_plan_personal.html": {
     "shingles": [
-      "2d6c2e81025b",
-      "c14b23aef678",
-      "cf661d61c0c4",
-      "c776c6115f6e",
-      "f082a4c61887",
-      "1d71d5edc208",
-      "6c4c27e7c5fc",
-      "541a86b3db3e",
-      "98bc4f6b67e8",
-      "2df665ae17b5",
-      "c96cde6cbbc8",
-      "df05f3058966",
-      "e4d43171e909",
-      "5d9e3eaa972c",
-      "58355255a691",
-      "57eaef0b00de",
-      "314442c6de63",
-      "50c6e55f2263",
-      "a4b1d79eb088"
+      "8b1c887a36e8",
+      "bbb9e92383de",
+      "52e8fd721dde",
+      "5d41d7b534af",
+      "d5e57fe332e3",
+      "14796f5e0b43",
+      "835090ff718b",
+      "e450440e38ca",
+      "4f8c5854791d",
+      "f627bfe0699f",
+      "4d9d61ac80ba",
+      "8ed8bc4612d8",
+      "701a93e1d06e",
+      "aa9437cfd0b8",
+      "1b190a9e7dd1",
+      "a27d6b5ac117",
+      "27d8570cb5fc",
+      "8c383cfe1a4c",
+      "7db64dc5c18b",
+      "01e1dd6c9247",
+      "cfd469719908",
+      "cdcb477804d5",
+      "bac0dced299d",
+      "7c9e0c0ba01f",
+      "0755bb926633",
+      "e3afd2a79492",
+      "7095137fc804",
+      "705278a0d551",
+      "7105e3b8f15e",
+      "c0958cb03e39",
+      "ca0490ef527c",
+      "e68b26e3b6c8",
+      "8ed3841d96ab",
+      "e33072445b3f",
+      "916f8035f935",
+      "e3a288a98697",
+      "ad12213b451d",
+      "b8c36e41ad4e",
+      "b1c4d86da17f",
+      "013a1b7ec534",
+      "66a20cdbf6e7",
+      "ea074c8b6019",
+      "c6fcfb0c9ed8",
+      "2fe467688248",
+      "a22d328b7aba",
+      "216d42f29a24",
+      "7f1cf8414e7a",
+      "f2f5e8cd1f44",
+      "afd8b13e0d92",
+      "fdf4175492cc",
+      "039910985d2b",
+      "811274280d1d",
+      "5cd86776ad05",
+      "59fb724d1aab",
+      "862cfcedfa43",
+      "f05ff97f931a",
+      "14d7bc7b7a42",
+      "7a8daa4eab7f",
+      "f50a27f559a4",
+      "8b21c0a4d09d",
+      "76c22bb69fbe",
+      "8c032c0df7f2",
+      "b9fa5df3051f",
+      "0c88cf5d1a22",
+      "5c218165207a",
+      "bf140c805011",
+      "b80fcdfe02b9",
+      "14e800d886ae"
     ],
     "numbers": [
+      "0",
       "00",
+      "030173",
       "0813",
+      "1",
+      "1.0",
       "10",
       "11500",
       "12",
       "1400",
+      "15",
+      "18",
       "184800",
       "19.9",
+      "1999",
       "2",
+      "2.0",
+      "2026",
       "23760",
+      "24",
+      "26",
+      "275",
       "299.9",
+      "3",
+      "3.0",
       "4",
       "4.1",
+      "4.5",
       "4.9",
+      "400",
+      "45",
       "49.9",
       "49500",
       "5",
       "5.3",
+      "5.4",
+      "5.5",
+      "500",
       "6",
       "6.99",
+      "6000",
       "7",
       "74",
+      "75",
       "8",
       "80",
+      "8999",
+      "9",
+      "9.9",
+      "90",
+      "920",
       "99.9"
     ],
     "lines": [
-      "a1706f3134d1",
+      "de070c7ff85b",
       "d3b0691bd9de",
       "fda2569d44b4",
       "dd5417aea835",
       "bd7e1554e1c6",
       "dbb3f4a9c355",
-      "d8a0bb95c351"
+      "b2090f007903"
     ],
-    "hash": "acde2ef8af22a169",
-    "bytes": 2032,
-    "shingleCount": 19,
+    "hash": "19e4e6c7d215c559",
+    "bytes": 6927,
+    "shingleCount": 68,
     "mode": "browser",
-    "checkedAt": "2026-12-27T05:57:39.980Z",
-    "lastGoodAt": "2026-12-27T05:57:39.980Z"
+    "checkedAt": "2026-12-27T18:07:54.483Z",
+    "lastGoodAt": "2026-12-27T18:07:54.483Z"
   },
   "https://www2.scnet.cn/ac/openapi/doc/2.0/moduleapi/plans/token-plan.html": {
     "shingles": [
@@ -278,8 +354,8 @@
     "bytes": 4181,
     "shingleCount": 40,
     "mode": "http",
-    "checkedAt": "2026-12-27T05:57:30.999Z",
-    "lastGoodAt": "2026-12-27T05:57:30.999Z"
+    "checkedAt": "2026-12-27T18:07:15.878Z",
+    "lastGoodAt": "2026-12-27T18:07:15.878Z"
   },
   "https://cloud.tencent.com/announce/detail/2432": {
     "shingles": [
@@ -347,8 +423,8 @@
     "bytes": 1805,
     "shingleCount": 17,
     "mode": "http",
-    "checkedAt": "2026-12-27T05:57:31.640Z",
-    "lastGoodAt": "2026-12-27T05:57:31.640Z"
+    "checkedAt": "2026-12-27T18:07:16.213Z",
+    "lastGoodAt": "2026-12-27T18:07:16.213Z"
   },
   "https://cloud.tencent.com/document/product/1823/130060": {
     "shingles": [
@@ -531,8 +607,8 @@
     "bytes": 6993,
     "shingleCount": 68,
     "mode": "http",
-    "checkedAt": "2026-12-27T05:57:31.956Z",
-    "lastGoodAt": "2026-12-27T05:57:31.956Z"
+    "checkedAt": "2026-12-27T18:07:16.606Z",
+    "lastGoodAt": "2026-12-27T18:07:16.606Z"
   },
   "https://help.aliyun.com/zh/model-studio/token-plan-overview": {
     "shingles": [
@@ -893,8 +969,8 @@
     "bytes": 18328,
     "shingleCount": 182,
     "mode": "http",
-    "checkedAt": "2026-12-27T05:57:32.327Z",
-    "lastGoodAt": "2026-12-27T05:57:32.327Z"
+    "checkedAt": "2026-12-27T18:07:17.582Z",
+    "lastGoodAt": "2026-12-27T18:07:17.582Z"
   },
   "https://cloud.baidu.com/doc/qianfan/s/wmh4sv6ya": {
     "shingles": [
@@ -1263,8 +1339,8 @@
     "bytes": 22734,
     "shingleCount": 226,
     "mode": "http",
-    "checkedAt": "2026-12-27T05:57:32.407Z",
-    "lastGoodAt": "2026-12-27T05:57:32.407Z"
+    "checkedAt": "2026-12-27T18:07:17.538Z",
+    "lastGoodAt": "2026-12-27T18:07:17.538Z"
   },
   "https://help.aliyun.com/zh/model-studio/coding-plan": {
     "shingles": [
@@ -2634,8 +2710,8 @@
     "bytes": 44998,
     "shingleCount": 448,
     "mode": "http",
-    "checkedAt": "2026-12-27T05:57:33.733Z",
-    "lastGoodAt": "2026-12-27T05:57:33.733Z"
+    "checkedAt": "2026-12-27T18:07:17.796Z",
+    "lastGoodAt": "2026-12-27T18:07:17.796Z"
   },
   "https://www.scnet.cn/home/subject/maas/index.html": {
     "shingles": [
@@ -2860,8 +2936,8 @@
     "bytes": 6503,
     "shingleCount": 64,
     "mode": "http",
-    "checkedAt": "2026-12-27T05:57:32.633Z",
-    "lastGoodAt": "2026-12-27T05:57:32.633Z"
+    "checkedAt": "2026-12-27T18:07:18.075Z",
+    "lastGoodAt": "2026-12-27T18:07:18.075Z"
   },
   "https://help.aliyun.com/zh/model-studio/model-pricing": {
     "shingles": [
@@ -4779,8 +4855,8 @@
     "bytes": 5187,
     "shingleCount": 50,
     "mode": "http",
-    "checkedAt": "2026-12-27T05:57:33.422Z",
-    "lastGoodAt": "2026-12-27T05:57:33.422Z"
+    "checkedAt": "2026-12-27T18:07:19.047Z",
+    "lastGoodAt": "2026-12-27T18:07:19.047Z"
   },
   "https://www.volcengine.com/docs/ark/agent-plan-personal-afp-credits-billing-rules?lang=zh": {
     "shingles": [
@@ -5727,8 +5803,8 @@
       "a79588a27474",
       "50fe1cb5620c",
       "cae9664fe8db",
-      "e1b514ce8567",
-      "833cafe1ad49",
+      "6566ae02c0b6",
+      "dfb80b0726a6",
       "f2001c7bf7a7",
       "4026c1f34c12",
       "a411264e6f2b",
@@ -5869,6 +5945,7 @@
       "25.27",
       "256",
       "26.00",
+      "27",
       "27.00",
       "28.00",
       "28.80",
@@ -6044,14 +6121,14 @@
       "23f55fb17d93",
       "5f8aac058db0",
       "11bc3a851c5e",
-      "65bf9b48e9c9"
+      "de7b317a0a6d"
     ],
-    "hash": "83d02c5eb22acfd8",
+    "hash": "28b20dd26436ec93",
     "bytes": 16448,
     "shingleCount": 163,
     "mode": "browser",
-    "checkedAt": "2026-12-27T05:57:50.943Z",
-    "lastGoodAt": "2026-12-27T05:57:50.943Z"
+    "checkedAt": "2026-12-27T18:07:37.981Z",
+    "lastGoodAt": "2026-12-27T18:07:37.981Z"
   },
   "https://commandcode.ai/docs/resources/pricing-limits": {
     "shingles": [
@@ -6706,8 +6783,8 @@
     "bytes": 40919,
     "shingleCount": 408,
     "mode": "http",
-    "checkedAt": "2026-12-27T05:57:30.830Z",
-    "lastGoodAt": "2026-12-27T05:57:30.830Z"
+    "checkedAt": "2026-12-27T18:07:15.482Z",
+    "lastGoodAt": "2026-12-27T18:07:15.482Z"
   },
   "https://platform.minimaxi.com/document/price": {
     "shingles": [
@@ -7225,13 +7302,13 @@
     "bytes": 38315,
     "shingleCount": 382,
     "mode": "http",
-    "checkedAt": "2026-12-27T05:57:34.622Z",
-    "lastGoodAt": "2026-12-27T05:57:34.622Z"
+    "checkedAt": "2026-12-27T18:07:19.711Z",
+    "lastGoodAt": "2026-12-27T18:07:19.711Z"
   },
   "https://ollama.com/pricing": {
     "shingles": [
-      "a22a349e3499",
-      "4be22e5f8ea8",
+      "4b7dd59b6da6",
+      "e820e12b51ec",
       "7f97a9a4a3e9",
       "19800220406b",
       "71ff703e5c1b",
@@ -7351,7 +7428,7 @@
       "120",
       "15.00",
       "16.67",
-      "191.5",
+      "191.6",
       "2",
       "2.00",
       "2.10",
@@ -7382,14 +7459,14 @@
       "90"
     ],
     "lines": [
-      "48b7445a51a4"
+      "e85458bd6d47"
     ],
-    "hash": "8fb030a293c98642",
+    "hash": "1cb69d42e29a0f74",
     "bytes": 6834,
     "shingleCount": 67,
     "mode": "http",
-    "checkedAt": "2026-12-27T05:57:30.538Z",
-    "lastGoodAt": "2026-12-27T05:57:30.538Z"
+    "checkedAt": "2026-12-27T18:07:15.335Z",
+    "lastGoodAt": "2026-12-27T18:07:15.336Z"
   },
   "https://platform.kimi.ai/docs/pricing/chat": {
     "shingles": [
@@ -9291,8 +9368,8 @@
     "bytes": 147631,
     "shingleCount": 1475,
     "mode": "http",
-    "checkedAt": "2026-12-27T05:57:31.332Z",
-    "lastGoodAt": "2026-12-27T05:57:31.332Z"
+    "checkedAt": "2026-12-27T18:07:16.384Z",
+    "lastGoodAt": "2026-12-27T18:07:16.384Z"
   },
   "https://commandcode.ai/pricing": {
     "shingles": [
@@ -10066,8 +10143,8 @@
     "bytes": 25489,
     "shingleCount": 253,
     "mode": "http",
-    "checkedAt": "2026-12-27T05:57:32.939Z",
-    "lastGoodAt": "2026-12-27T05:57:32.939Z"
+    "checkedAt": "2026-12-27T18:07:17.880Z",
+    "lastGoodAt": "2026-12-27T18:07:17.880Z"
   },
   "https://platform.minimax.io/docs/pricing": {
     "shingles": [
@@ -11575,8 +11652,8 @@
     "bytes": 121837,
     "shingleCount": 1217,
     "mode": "http",
-    "checkedAt": "2026-12-27T05:57:31.848Z",
-    "lastGoodAt": "2026-12-27T05:57:31.848Z"
+    "checkedAt": "2026-12-27T18:07:17.424Z",
+    "lastGoodAt": "2026-12-27T18:07:17.424Z"
   },
   "https://docs.z.ai/guides/overview/pricing": {
     "shingles": [
@@ -12094,8 +12171,8 @@
     "bytes": 40633,
     "shingleCount": 405,
     "mode": "http",
-    "checkedAt": "2026-12-27T05:57:31.295Z",
-    "lastGoodAt": "2026-12-27T05:57:31.295Z"
+    "checkedAt": "2026-12-27T18:07:16.594Z",
+    "lastGoodAt": "2026-12-27T18:07:16.594Z"
   },
   "https://open.bigmodel.cn/pricing": {
     "shingles": [
@@ -12197,8 +12274,8 @@
     "bytes": 2565,
     "shingleCount": 24,
     "mode": "browser",
-    "checkedAt": "2026-12-27T05:57:41.910Z",
-    "lastGoodAt": "2026-12-27T05:57:41.910Z"
+    "checkedAt": "2026-12-27T18:07:28.505Z",
+    "lastGoodAt": "2026-12-27T18:07:28.505Z"
   },
   "https://www.kimi.com/membership/pricing": {
     "shingles": [
@@ -12247,8 +12324,8 @@
     "bytes": 1679,
     "shingleCount": 15,
     "mode": "browser",
-    "checkedAt": "2026-12-27T05:57:45.120Z",
-    "lastGoodAt": "2026-12-27T05:57:45.120Z"
+    "checkedAt": "2026-12-27T18:07:28.231Z",
+    "lastGoodAt": "2026-12-27T18:07:28.231Z"
   },
   "https://bigmodel.cn/glm-coding": {
     "shingles": [
@@ -12341,8 +12418,8 @@
     "bytes": 2728,
     "shingleCount": 26,
     "mode": "browser",
-    "checkedAt": "2026-12-27T05:57:37.024Z",
-    "lastGoodAt": "2026-12-27T05:57:37.024Z"
+    "checkedAt": "2026-12-27T18:07:21.763Z",
+    "lastGoodAt": "2026-12-27T18:07:21.763Z"
   },
   "https://platform.minimaxi.com/subscribe/token-plan": {
     "shingles": [
@@ -12406,8 +12483,8 @@
     "bytes": 2076,
     "shingleCount": 19,
     "mode": "browser",
-    "checkedAt": "2026-12-27T05:57:40.348Z",
-    "lastGoodAt": "2026-12-27T05:57:40.348Z"
+    "checkedAt": "2026-12-27T18:07:24.681Z",
+    "lastGoodAt": "2026-12-27T18:07:24.681Z"
   },
   "https://mimo.mi.com/docs/zh-CN/price/pay-as-you-go": {
     "shingles": [
@@ -12484,8 +12561,8 @@
     "bytes": 2298,
     "shingleCount": 21,
     "mode": "http",
-    "checkedAt": "2026-12-27T05:57:32.240Z",
-    "lastGoodAt": "2026-12-27T05:57:32.240Z"
+    "checkedAt": "2026-12-27T18:07:17.852Z",
+    "lastGoodAt": "2026-12-27T18:07:17.852Z"
   },
   "https://www.siliconflow.com/pricing": {
     "shingles": [
@@ -12748,8 +12825,8 @@
     "bytes": 15235,
     "shingleCount": 151,
     "mode": "http",
-    "checkedAt": "2026-12-27T05:57:31.807Z",
-    "lastGoodAt": "2026-12-27T05:57:31.807Z"
+    "checkedAt": "2026-12-27T18:07:16.812Z",
+    "lastGoodAt": "2026-12-27T18:07:16.812Z"
   },
   "https://mimo.mi.com/docs/zh-CN/tokenplan/subscription": {
     "shingles": [
@@ -12911,179 +12988,180 @@
     "bytes": 4863,
     "shingleCount": 47,
     "mode": "browser",
-    "checkedAt": "2026-12-27T05:57:38.471Z",
-    "lastGoodAt": "2026-12-27T05:57:38.471Z"
+    "checkedAt": "2026-12-27T18:07:22.630Z",
+    "lastGoodAt": "2026-12-27T18:07:22.630Z"
   },
   "https://antigravity.google/docs/plans": {
     "shingles": [
-      "fb0490f26b3c",
-      "a672749b5dcb",
-      "ee7d1a2cf5a4",
-      "00923e065974",
-      "d9884a009c9e",
-      "4b29781b0072",
-      "11d25ec7486f",
-      "5d5becedb00b",
-      "f76bced4eabd",
-      "bf7677e64834",
-      "9ee818b6105f",
-      "36579deed3f1",
-      "ad7c4365a1d8",
-      "2612654e520a",
-      "c37db2d4ac2c",
-      "9acd043c81ad",
-      "ebed525ae78a",
-      "af148a5a20ae",
-      "2f690e4c184d",
-      "dcb27296b612",
-      "22f313b35b72",
-      "9c7be53a034a",
-      "c19ac7354c16",
-      "43ab07e424d4",
-      "792229797169",
-      "f7bdc34232f5",
-      "b6261af41615",
-      "f6f253563f81",
-      "54e988488c92",
-      "84c2d114a355",
-      "1089b28e4162",
-      "953814777731",
-      "04d3a7a88411",
-      "28e39dca4e24",
-      "15a847d4afc5",
-      "b3ce29c093ba",
-      "68d9d6dd0fb4",
-      "560e25acf206",
-      "dd74dbf1ad9e",
-      "f4b40e28cab6",
-      "5e78befa9015",
-      "4d3ed5e6a4b9",
-      "eb0a4b630b65",
-      "de953134324b",
-      "fe3f4c0b4cc4",
-      "1c160272cfbb",
-      "f07097469729",
-      "85bb58fe64db",
-      "0e1da0296fd9",
-      "9a1474ca6184",
-      "30c88b98eb06",
-      "59c27b8d1bfb",
-      "73492a83129e",
-      "7b29418a55c6",
-      "861f7c1dcb66",
-      "a7c0a35867a4",
-      "e74097d6f83a",
-      "36e30254751d",
-      "736f632a63be",
-      "9d1af559b026",
-      "3ee49a9ae1bc",
-      "23cca954fa4e",
-      "d390ac7c055b",
-      "2c7542420b4c",
-      "346cf5f3f67c",
-      "92bd765af0e4",
-      "7b835f2eafe4",
-      "e877861897c1",
-      "c4ae048320d4",
-      "f9388cf7a7d8",
-      "e00bfb1e0db2",
-      "aeee432f4012",
-      "e8e83907fecf",
-      "bc712deffeda",
-      "749b80fc40cd",
-      "b6f2691d05df",
-      "8348d5bef8f4",
-      "3d464a949a58",
-      "4ccacf0f894d",
-      "053224a0b4a9",
-      "060530d41b91",
-      "c10941504b5c",
-      "c64cda424d07",
-      "529e35e96d2b",
-      "f2bf658a0a2b",
-      "840a85740b75",
-      "b29667e4fc90",
-      "8141a0cd323b",
-      "249d9cf1d12e",
-      "7b04e1658e8f",
-      "b9463fd24283",
-      "ef70d921c90d",
-      "fb8805d381f4",
-      "7b24aec5ae67",
-      "fb3e3bb08e2f",
-      "6d59f0eeeb91",
-      "912156546f95",
-      "99d99dde5886",
-      "548402c88e9e",
-      "17b3a770b5ce",
-      "7834a35051ba",
-      "05a159f15d95",
-      "2cd34e53ff1d",
-      "87ba4584a120",
-      "924e2421c5ed",
-      "a6ca7145f631",
-      "0a407062aef5",
-      "308d9b6c912a",
-      "11db53075264",
-      "e55b076c0703",
-      "7544aca24328",
-      "cc2fdddeede2",
-      "d4d40ab2fedc",
-      "44f963c6e25d",
-      "488d79fa7568",
-      "df3bd6226119",
-      "9f99b780a995",
-      "9b15416b0f5b",
-      "e4e3f37ea6ac",
-      "e48d23f6f437",
-      "d5863f083eaf",
-      "2639ebc81c2e",
-      "ce021117097a",
-      "77e9d41267cf",
-      "a4e266ba50ad",
-      "1b7745b3e3d9",
-      "b06fb967e3ae",
-      "d6645d03501a",
-      "f5480418ff40",
-      "7a38d6d3630c",
-      "4e1b0a296cee",
-      "e96e20bd8205",
-      "7e5bc5d1d28f",
-      "346e9e16a628",
-      "90758e44449c",
-      "125d0b0dd6b6",
-      "93f382733a74",
-      "e2e1770c24b5",
-      "d049dc29b80d",
-      "a46c59323b7a",
-      "50f2fa764ad4",
-      "376bf618cf2a",
-      "a851e6e1ce64",
-      "2d8c7a0fbdcd",
-      "66bb0ee2c2fc",
-      "772622301591",
-      "a655cd5c56e5",
-      "4344ac64a2e2",
-      "d92eb2b2904b",
-      "060e2548bed1",
-      "c92c6908522d",
-      "d4edf99e2174",
-      "6a7118d12183",
-      "de97cfaa1be3",
-      "ff7c1c96096c",
-      "34d336296ce4",
-      "bd113df4b878",
-      "b57270c09f96",
-      "29fdeb0224fd",
-      "071f5bb95312",
-      "4c0dd5232cc6",
-      "2a8ad5f6dff2",
-      "b3214bdd0401",
-      "fd2e7fa789bf",
-      "24bd21af9ec2",
-      "8f70243f6b6f",
-      "2ed912499a46",
-      "cb21dfa49363"
+      "587524934029",
+      "3342f476b7c0",
+      "6795503abe1c",
+      "f2d16a8ff064",
+      "cbcadcc81fdc",
+      "1381364ccc3d",
+      "2612b9dce76b",
+      "15e6a7ff0b3e",
+      "ac36a4f27a86",
+      "7c61dafdea77",
+      "ac85837d9ff4",
+      "08121d862d81",
+      "b68adf40fc2d",
+      "3526e37ce36c",
+      "9ecc4160db55",
+      "972cb63a9166",
+      "d9e1615a8b8f",
+      "5ac6c9508176",
+      "f5141acdde8c",
+      "0a34d60f78d1",
+      "aa477cce04a7",
+      "bd649bf866fb",
+      "2b3ffbd83350",
+      "7eb7e1958d31",
+      "109675ba7534",
+      "34cd44034343",
+      "035fcbf4cac2",
+      "440d8334dc43",
+      "0d4be0dbd520",
+      "5a6f109112b6",
+      "477a32cc1329",
+      "823c77d07f36",
+      "900d3ae7b553",
+      "6b0197242331",
+      "b312e57503e6",
+      "3f945803c8a8",
+      "2c4ea56a4719",
+      "bb9346b5c634",
+      "5005dc811886",
+      "fb5d37499c43",
+      "3a0608f0abb6",
+      "a6f338740834",
+      "83c2902c9663",
+      "a6612ceb5360",
+      "87e6182e7678",
+      "59c0dfe87350",
+      "f172d2e018ea",
+      "1ad22af9be9b",
+      "b4fd3cbf134f",
+      "9c8494447567",
+      "4f8a89f5b713",
+      "19547963b446",
+      "488d20a9a4f7",
+      "83cc02b37ac6",
+      "d9af738eee6a",
+      "b44fffdf2b2d",
+      "2afbe172fa1b",
+      "d5334cc478f8",
+      "da46a3a4ea22",
+      "642b3b110b4b",
+      "20a43d4b405c",
+      "77a92a43adb4",
+      "567dbecaa3b3",
+      "5a259ee73dc1",
+      "b3b88675abd0",
+      "497d81ae9fa2",
+      "a6f66d747256",
+      "d84ea9a4b83c",
+      "3b76c9946cab",
+      "0e8ba8a8a16c",
+      "16861feb3c90",
+      "8b900a5ac3b1",
+      "f73e56220f28",
+      "f6b699346628",
+      "dd5ff65b468f",
+      "531636946f24",
+      "b4e167df68b3",
+      "f0a33f9ad579",
+      "196ef1e16abb",
+      "adcd5b433ef4",
+      "120bf95975d1",
+      "83bccf0c50eb",
+      "ad23e69c9712",
+      "d5bff1b8f54d",
+      "1abcd79c1d47",
+      "509f1f6b514c",
+      "f088305ffa96",
+      "799d94318fb3",
+      "2c035c1cf793",
+      "88b49c423f9d",
+      "b2043593fa4a",
+      "4c69a50ba354",
+      "6bfe9a89162a",
+      "85fb058a7111",
+      "e62afd779456",
+      "708472bce032",
+      "75eb00fc8f24",
+      "c8f81f39e20d",
+      "9fecbafe94e2",
+      "185fa7ab932f",
+      "8fc61925e5a6",
+      "766d79210ef4",
+      "dc40ac2086da",
+      "1cf070556aa5",
+      "cb07956850b7",
+      "c5fd5c3ed50f",
+      "dc19484cd737",
+      "d8b3c78c187e",
+      "af85186b84d3",
+      "325872dfd3d3",
+      "269aca12972c",
+      "dc09daadcf30",
+      "f0501e5c8ad8",
+      "362084242cdf",
+      "b784a2a839e0",
+      "da852a4bf36e",
+      "c60c9e509266",
+      "ec0532099946",
+      "50eb9614fe9c",
+      "081c2bc1557e",
+      "e4ea0000041b",
+      "356f993c579d",
+      "78ee3c5fd5f9",
+      "4b5b793bac14",
+      "9e320bb90f9b",
+      "985b2bdc40b1",
+      "680eda3d7d23",
+      "38e068b461b4",
+      "70d4fd666ffe",
+      "f171369633f9",
+      "11ad3b37b281",
+      "6197922b876b",
+      "3067a10a92e0",
+      "0ce456267e59",
+      "fe6e19858168",
+      "57b0c00ef054",
+      "608df11ac922",
+      "50acb61820fb",
+      "83a12fc06f7e",
+      "44090475bce1",
+      "866e365e2f7a",
+      "dd96c113c654",
+      "a841ac06368d",
+      "5e538014d1b2",
+      "116c57fdbc62",
+      "1b1d2dfac035",
+      "709a1c4f6617",
+      "96221db9b4ec",
+      "4dcb8c936b90",
+      "14e31f27b8f2",
+      "68d9197f1e43",
+      "17d683bf76cc",
+      "bd6088353a39",
+      "d04d81a38d54",
+      "69731b41af54",
+      "dc9887a78569",
+      "b85cd56ed5d7",
+      "b2bcc7b4e89e",
+      "cf1620340827",
+      "0e2e70829f30",
+      "d4be1b8cf716",
+      "534efba478f5",
+      "6876c0133a93",
+      "7a2c15665696",
+      "6bbf57251173",
+      "38a480950566",
+      "fde791f2b4b4",
+      "17f16d3607ff",
+      "03465e881785"
     ],
     "numbers": [
       "0",
@@ -13094,7 +13172,7 @@
       "5"
     ],
     "lines": [
-      "43df099886a7",
+      "bdb9716f0cb0",
       "7e7367e3ed21",
       "6acbd3fda243",
       "a5aeec0c6b8a",
@@ -13103,12 +13181,12 @@
       "c7c69cad32f0",
       "c63cc3f24de5"
     ],
-    "hash": "98af33d12298be57",
-    "bytes": 16994,
-    "shingleCount": 168,
+    "hash": "7a15cfdb2d56b71c",
+    "bytes": 17025,
+    "shingleCount": 169,
     "mode": "http",
-    "checkedAt": "2026-12-27T05:57:31.711Z",
-    "lastGoodAt": "2026-12-27T05:57:31.711Z"
+    "checkedAt": "2026-12-27T18:07:17.178Z",
+    "lastGoodAt": "2026-12-27T18:07:17.178Z"
   },
   "https://antigravity.google/blog/changes-to-antigravity-plans": {
     "shingles": [
@@ -13210,8 +13288,8 @@
     "bytes": 7266,
     "shingleCount": 71,
     "mode": "http",
-    "checkedAt": "2026-12-27T05:57:30.774Z",
-    "lastGoodAt": "2026-12-27T05:57:30.774Z"
+    "checkedAt": "2026-12-27T18:07:15.670Z",
+    "lastGoodAt": "2026-12-27T18:07:15.670Z"
   },
   "https://x.ai/pricing": {
     "shingles": [
@@ -13276,8 +13354,8 @@
     "bytes": 4187,
     "shingleCount": 40,
     "mode": "http",
-    "checkedAt": "2026-12-27T05:57:31.853Z",
-    "lastGoodAt": "2026-12-27T05:57:31.853Z"
+    "checkedAt": "2026-12-27T18:07:17.191Z",
+    "lastGoodAt": "2026-12-27T18:07:17.191Z"
   },
   "https://opencode.ai/docs/go": {
     "shingles": [
@@ -13577,8 +13655,8 @@
     "bytes": 20270,
     "shingleCount": 201,
     "mode": "http",
-    "checkedAt": "2026-12-27T05:57:31.650Z",
-    "lastGoodAt": "2026-12-27T05:57:31.650Z"
+    "checkedAt": "2026-12-27T18:07:17.029Z",
+    "lastGoodAt": "2026-12-27T18:07:17.029Z"
   },
   "https://claude.com/pricing": {
     "shingles": [
@@ -13887,8 +13965,8 @@
     "bytes": 24783,
     "shingleCount": 246,
     "mode": "http",
-    "checkedAt": "2026-12-27T05:57:30.874Z",
-    "lastGoodAt": "2026-12-27T05:57:30.874Z"
+    "checkedAt": "2026-12-27T18:07:15.660Z",
+    "lastGoodAt": "2026-12-27T18:07:15.660Z"
   },
   "https://opencode.ai/docs/zen": {
     "shingles": [
@@ -14509,8 +14587,8 @@
     "bytes": 39153,
     "shingleCount": 390,
     "mode": "http",
-    "checkedAt": "2026-12-27T05:57:31.672Z",
-    "lastGoodAt": "2026-12-27T05:57:31.672Z"
+    "checkedAt": "2026-12-27T18:07:17.053Z",
+    "lastGoodAt": "2026-12-27T18:07:17.053Z"
   },
   "https://docs.x.ai/docs/pricing": {
     "shingles": [
@@ -14703,8 +14781,8 @@
     "bytes": 11544,
     "shingleCount": 114,
     "mode": "http",
-    "checkedAt": "2026-12-27T05:57:31.985Z",
-    "lastGoodAt": "2026-12-27T05:57:31.985Z"
+    "checkedAt": "2026-12-27T18:07:17.558Z",
+    "lastGoodAt": "2026-12-27T18:07:17.558Z"
   },
   "https://developers.openai.com/api/docs/pricing": {
     "shingles": [
@@ -15057,8 +15135,8 @@
     "bytes": 24070,
     "shingleCount": 239,
     "mode": "http",
-    "checkedAt": "2026-12-27T05:57:31.600Z",
-    "lastGoodAt": "2026-12-27T05:57:31.600Z"
+    "checkedAt": "2026-12-27T18:07:17.015Z",
+    "lastGoodAt": "2026-12-27T18:07:17.015Z"
   },
   "https://platform.claude.com/docs/en/about-claude/pricing": {
     "shingles": [
@@ -15516,8 +15594,8 @@
     "bytes": 32423,
     "shingleCount": 323,
     "mode": "http",
-    "checkedAt": "2026-12-27T05:57:31.919Z",
-    "lastGoodAt": "2026-12-27T05:57:31.919Z"
+    "checkedAt": "2026-12-27T18:07:17.263Z",
+    "lastGoodAt": "2026-12-27T18:07:17.263Z"
   },
   "https://ai.google.dev/gemini-api/docs/pricing": {
     "shingles": [
@@ -16792,8 +16870,8 @@
     "bytes": 107661,
     "shingleCount": 1055,
     "mode": "http",
-    "checkedAt": "2026-12-27T05:57:32.818Z",
-    "lastGoodAt": "2026-12-27T05:57:32.818Z"
+    "checkedAt": "2026-12-27T18:07:18.529Z",
+    "lastGoodAt": "2026-12-27T18:07:18.529Z"
   },
   "https://ark.volcengine.com/region:cn-beijing/docs/agent-plan-personal-plan-overview": {
     "shingles": [
@@ -16988,8 +17066,8 @@
     "bytes": 6978,
     "shingleCount": 68,
     "mode": "http",
-    "checkedAt": "2026-12-27T05:57:31.724Z",
-    "lastGoodAt": "2026-12-27T05:57:31.724Z"
+    "checkedAt": "2026-12-27T18:07:16.220Z",
+    "lastGoodAt": "2026-12-27T18:07:16.220Z"
   },
   "https://chatgpt.com/codex/pricing": {
     "shingles": [
