@@ -1,7 +1,7 @@
 {
   "USDCNY": 6.685703,
   "source": "open.er-api.com",
-  "fetchedAt": "2026-12-28T06:53:36.462Z",
+  "fetchedAt": "2026-12-28T22:39:04.060Z",
   "stale": false,
   "attempts": [
     {
@@ -9,7 +9,7 @@
       "url": "https://open.er-api.com/v6/latest/USD",
       "ok": true,
       "rate": 6.685703,
-      "ms": 1031
+      "ms": 917
     }
   ]
 }
